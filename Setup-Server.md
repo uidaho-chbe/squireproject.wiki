@@ -1,6 +1,5 @@
-
-
-configure new server
+## Configure new server
+```
 root@www:~# passwd
 root@www:~# nano /etc/motd.tail                                          
 root@www:~# mysql_secure_installation
@@ -22,9 +21,10 @@ To                         Action      From
 80 (v6)                    ALLOW       Anywhere (v6)
 443 (v6)                   ALLOW       Anywhere (v6)
 25/tcp (v6)                ALLOW       Anywhere (v6)
+```
 
-
-install LEMP stack
+## Install LEMP stack
+```
 root@www:~# apt-get update
 root@www:~# apt-get upgrade
 root@www:~# apt-get install nginx php5-fpm php5-cli php5-mcrypt git lrzsz unzip zip
@@ -35,9 +35,11 @@ generate dhparams into /etc/nginx/ssl
 generate csr
 openssl req -new -newkey rsa:2048 -nodes -out star_squireproject_com.csr -keyout star_squireproject_com.key -subj "/C=US/ST=Idaho/L=Moscow/O=Squire Project/OU=Web/CN=*.squireproject.com"
 install certificates into /etc/nginx/ssl
+```
 
 
-NGINX CONFIG
+## NGINX Config
+```
 root@www:~# nano /etc/nginx/sites-available/squireproject.com
 	see squireproject.com.nginx
 root@www:~# nano /etc/nginx/sites-available/star.squireproject.com
@@ -45,8 +47,10 @@ root@www:~# nano /etc/nginx/sites-available/star.squireproject.com
 root@www:~# rm /etc/nginx/sites-enabled/default
 root@www:~# ln -s /etc/nginx/sites-available/squireproject.com /etc/nginx/sites-enabled/squireproject.com
 root@www:~# ln -s /etc/nginx/sites-available/star.squireproject.com /etc/nginx/sites-enabled/star.squireproject.com
+```
 
-SETUP PRIMARY DOMAIN AND PMA
+## Setup Primary Domain and PMA
+```
 root@www:~# adduser squire
 root@www:~# su squire
 squire@www:~$ cd
@@ -56,8 +60,10 @@ squire@www:~/public$ wget https://files.phpmyadmin.net/phpMyAdmin/4.6.0/phpMyAdm
 squire@www:~/public$ unzip phpMyAdmin-4.6.0-all-languages.zip
 squire@www:~/public$ mv phpMyAdmin-4.6.0-all-languages phpmyadmin
 squire@www:~/public$ rm phpMyAdmin-4.6.0-all-languages.zip
+```
 
-
-INSTALL COMPOSER
+## Install Composer
+```
 apt-get install curl php5-cli git
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+```
