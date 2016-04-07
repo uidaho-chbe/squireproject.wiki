@@ -1,6 +1,5 @@
 Default Server config for squireproject.com:
-`
-server {
+`server {
 	listen   80;
 	listen   [::]:80;
 	listen   443 default ssl;
@@ -48,13 +47,10 @@ server {
 		fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 		include fastcgi_params;
 	}
-}
-`
+}`
 
-Config for USER.squireproject.com
-`
-
-server {
+Config for USER.squireproject.com:
+`server {
 	listen   80;
 	listen   [::]:80;
 	listen   443 default ssl;
@@ -105,5 +101,4 @@ server {
 		fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 		include fastcgi_params;
 	}
-}
-`
+}`
