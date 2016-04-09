@@ -49,6 +49,28 @@ root@www:~# ln -s /etc/nginx/sites-available/squireproject.com /etc/nginx/sites-
 root@www:~# ln -s /etc/nginx/sites-available/star.squireproject.com /etc/nginx/sites-enabled/star.squireproject.com
 ```
 
+## php5-fpm Config
+```
+root@www:~# nano /etc/php5/fpm/pool.d/sites.conf
+[squire]
+user = squire
+group = squire
+listen = /var/run/php5-fpm-squire.sock
+listen.owner = www-data
+listen.group = www-data
+pm = dynamic
+pm.max_children = 5
+pm.start_servers = 2
+pm.min_spare_servers = 1
+pm.max_spare_servers = 3
+chdir = /
+
+root@www:~# nano /etc/php5/fpm/conf.d/05-opcache.ini
+opcache.enable=0
+
+root@www:~# service php5-fpm restart
+```
+
 ## Setup Primary Domain and PMA
 ```
 root@www:~# adduser squire
