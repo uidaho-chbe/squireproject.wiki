@@ -1,4 +1,5 @@
 Default Server config for squireproject.com:
+
 `server {
 	listen   80;
 	listen   [::]:80;
@@ -50,6 +51,7 @@ Default Server config for squireproject.com:
 }`
 
 Config for USER.squireproject.com:
+
 `server {
 	listen   80;
 	listen   [::]:80;
