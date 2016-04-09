@@ -1,1 +1,1 @@
-Start with the [[Setup Webspace]] wiki page first.
+Start with the [[Create Webspace]] wiki page first.
