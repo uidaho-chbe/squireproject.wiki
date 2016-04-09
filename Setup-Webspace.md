@@ -18,7 +18,6 @@
 8. generate application
     - $ php artisan key:generate
 9. perms
-    - $ cd ~/squireproject/storage
-    - $ chmod 777 *
-    - $ chmod 777 */*
+    - $ find ~/squireproject/storage -type d -exec chmod 775 {} +      
+    - $ find ~/squireproject/storage -type f -exec chmod 664 {} +
 10. go to https://USERNAME.squireproject.com/ and you should not see any errors. (just Laravel5 for now)
