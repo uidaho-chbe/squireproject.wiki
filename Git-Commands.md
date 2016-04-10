@@ -22,7 +22,7 @@ We'll be using the branching model for our project on GitHub. In this model, eve
 3. Now push your changed branch: `git push origin [branch-name]`
 
 ### To update your branch:
-1. `git pull`
-2. `git stash`                 //this "stashes" any changes you have to your branch, without commiting them
-3. `git rebase origin master`  //this updates your branch to master, then reapplies commits that you've made back on to it
-4. `git stash apply`           //this reapplies the stashed changes, bringing your branch back to where it was
+1. First: `git pull`
+2. "Stashes" any changes you have to your branch, without committing them: `git stash`
+3. Updates your branch to master, then reapplies commits that you've made back on to it: `git rebase origin master`
+4. Reapplies the stashed changes, bringing your branch back to where it was: `git stash apply`
