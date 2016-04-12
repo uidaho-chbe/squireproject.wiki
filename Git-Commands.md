@@ -41,7 +41,7 @@ Use case: You have made some commits that you want to push to your remote branch
 3. Now push your changed branch: `git push origin [branch-name]`
 
 ### Pull Request
-Use case: You have __finished__ work on a feature, OR you would like an intermediate step to be reviewed by another team member. (This is all done on GitHub). Note: If your branch is not up to date with master, you will not be able to merge the branch and will need to go through the steps to update it (see Update Branch with Changes from Master section)
+Use case: You have __finished__ work on a feature, OR you would like an intermediate step to be reviewed by another team member. (This is all done on GitHub). Note: If your branch is not up to date with master, you will not be able to merge the branch and will need to go through the steps to update it (see [this](https://github.com/uidaho/squireproject/wiki/Git-Commands#update-branch-with-changes-from-master) section)
 
 1. With your changes pushed to your branch, navigate to [pull requests](https://github.com/uidaho/squireproject/pulls) and click "New Pull Request"
 2. Compare `master` to your branch.
