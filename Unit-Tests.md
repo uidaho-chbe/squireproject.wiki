@@ -1,0 +1,33 @@
+Follows is a compilation of all unit tests, checked ones being complete. Feel free to add any that you see necessary.
+
+- [x] Landing page (`/`) [b2129cb019dd3b936f00c268956489347ce96c3d]
+  - [x] guest user sees intro page [3f90e07d736b19e536f0249ab25cc69db70cc095]
+  - [x] registered user redirected to `/projectfinder` [b2129cb019dd3b936f00c268956489347ce96c3d]
+- [x] Login [a1ca8b9f5ebaf9d3ed12ead16968eac50187dcec]
+  - [x] incorrect credentials, stay: `/login`[a1ca8b9f5ebaf9d3ed12ead16968eac50187dcec]
+  - [x] correct credentials, redirect: `/projectfinder` [a1ca8b9f5ebaf9d3ed12ead16968eac50187dcec]
+- [x] Register [all: 6be44e25f600ce89e90ea738c49f9c69474f3ea3]
+  - [x] username too short
+  - [x] malformed email address
+  - [x] mismatched passwords
+  - [x] password too short
+  - [x] submit good information
+    - [x] new user in database
+    - [x] redirected to `/projectfinder`
+- [ ] Create Project
+  - [x] guest user redirected to `/login` [6ebcec7ed5f101fc835680e8fbc77e4969685830]
+  - [ ] no title, stay `/create` [[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R28)]
+  - [ ] no description, stay `/create` [[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R32)]
+  - [ ] no body, stay `/create`[[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R36)]
+  - [ ] no image, stay `/create`[[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R39)]
+  - [x] create valid project [6ebcec7ed5f101fc835680e8fbc77e4969685830]
+    - [x] exists in database [6ebcec7ed5f101fc835680e8fbc77e4969685830]
+    - [x] redirected to page `/project/{id}` [6ebcec7ed5f101fc835680e8fbc77e4969685830]
+    - [x] image uploaded and moved to correct path [6ebcec7ed5f101fc835680e8fbc77e4969685830]
+- [ ] Delete Project 
+  - [ ] deleting non existant project
+  - [ ] deleting existing project [partial: a071645dc060e2fad676ff0b92f9b9053b6e2237]
+    - [ ] removed from database
+    - [ ] project image deleted from path
+    - [ ] redirected to page `/projectfinder`
+- [ ] 404 Page
