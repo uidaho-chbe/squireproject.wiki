@@ -9,10 +9,10 @@ Licensing:
 IDE Installation Linux:
 * Download PhpStorm
 * Open a terminal and navigate to the directory where phpstorm is located.
-* tar -xf PhpStorm-20*.* to extract the executable.
-* cd PhpStorm-*.*.*
-* cd bin
-* ./phpstorm.sh
+* ``` tar -xf PhpStorm-*.* ``` to extract the executable.
+* ``` cd PhpStorm-*.*.* ```
+* ``` cd bin ```
+* ``` ./phpstorm.sh ```
 * Insert License Information
 
 IDE Setup:
