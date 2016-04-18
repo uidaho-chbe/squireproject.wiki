@@ -7,7 +7,7 @@ Here are the agreed upon routes for the project. Follow these for your correspon
         /create
         /delete/{title} 
         /comments
-                 /edit/{projectcomment}
+                 /edit/{comment}
         /view/{title}
         /{title}
 ```
