@@ -63,3 +63,8 @@ Use case: A pull request has been merged into master, and you want to update you
   - If you get an error saying "Merge Conflict", prepare for some fun. This happens when you've edited a file on your branch, that was also modified on the master branch. You'll need to resolve these conflicts. [Here is a great resource](https://githowto.com/resolving_conflicts) on resolving conflicts. Don't hesitate to reach out to @boss2849 if you need help!
 6. Reapply the stashed changes, bringing your branch back to where it was: `git stash apply`
   - You can also encounter merge conflicts here, same game as in the previous point.
+
+### Remove References to Old Branches
+Use case: You have been keeping your repository up to date, and as such it has a bunch of references to deleted branches. When a branch is deleted on GitHub and you update your repository, it doesn't remove your local references to those branches. You can see all remote references by doing `git branch -a`.
+
+1. Remove references to old branches: `git fetch -p`
