@@ -30,4 +30,9 @@ Follows is a compilation of all unit tests, checked ones being complete. Feel fr
     - [ ] removed from database
     - [ ] project image deleted from path
     - [ ] redirected to page `/projectfinder`
+- [ ] Project Comment
+  - [ ] create comment
+    - [ ] comment to short
+    - [ ] comment doesn't contain a letter
+  - [ ] delete comment
 - [ ] 404 Page
