@@ -24,15 +24,21 @@ Follows is a compilation of all unit tests, checked ones being complete. Feel fr
     - [x] exists in database 
     - [x] redirected to page `/project/{title}`
     - [x] image uploaded and moved to correct path
-- [ ] Delete Project 
-  - [ ] deleting non existant project
-  - [x] deleting existing project
-    - [x] removed from database
-    - [x] project image deleted from path
-    - [x] redirected to page `/projectfinder`
-- [ ] Project Comment
-  - [ ] create comment
-    - [ ] comment to short
-    - [ ] comment doesn't contain a letter
-  - [ ] delete comment
+- [ ] Project Page
+  - [x] Buttons
+    - [x] View files as guest & authed user
+    - [x] Delete button as guest & authed user
+  - [ ] Delete Project 
+    - [ ] deleting non existant project
+    - [x] deleting project using direct link
+    - [x] deleting project as non-owner
+    - [x] deleting existing project
+      - [x] removed from database
+      - [x] project image deleted from path
+      - [x] redirected to page `/projectfinder`
+  - [ ] Project Comment
+    - [ ] create comment
+      - [ ] comment to short
+      - [ ] comment doesn't contain a letter
+    - [ ] delete comment
 - [ ] 404 Page
