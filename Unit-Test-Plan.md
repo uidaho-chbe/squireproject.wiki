@@ -36,9 +36,20 @@ Follows is a compilation of all unit tests, checked ones being complete. Feel fr
       - [x] removed from database
       - [x] project image deleted from path
       - [x] redirected to page `/projectfinder`
-  - [ ] Project Comment
-    - [ ] create comment
-      - [ ] comment to short
-      - [ ] comment doesn't contain a letter
-    - [ ] delete comment
+- [ ] Project Comment
+  - [x] authenticated users view
+  - [x] non-authenticated users view
+  - [ ] create comment
+    - [x] valid comment
+    - [ ] comment to short
+    - [ ] comment doesn't contain a letter
+  - [x] edit a comment
+  - [x] delete comment
+- [x] Project Following
+  - [x] authenticated users view
+  - [x] non-authenticated users view
+  - [x] follow project
+  - [x] users view after someone else follows the project
+  - [x] un-follow project
 - [ ] 404 Page
+- [ ] 403 Page
