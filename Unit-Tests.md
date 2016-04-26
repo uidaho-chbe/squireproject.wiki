@@ -14,22 +14,22 @@ Follows is a compilation of all unit tests, checked ones being complete. Feel fr
   - [x] submit good information
     - [x] new user in database
     - [x] redirected to `/projectfinder`
-- [ ] Create Project
+- [x] Create Project
   - [x] guest user redirected to `/login`
-  - [ ] no title, stay `/create` [[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R28)]
-  - [ ] no description, stay `/create` [[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R32)]
-  - [ ] no body, stay `/create`[[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R36)]
-  - [ ] no image, stay `/create`[[partial: 6ebcec](https://github.com/uidaho/squireproject/commit/6ebcec7ed5f101fc835680e8fbc77e4969685830#diff-b9579dcde68670848da8a742be5309d9R39)]
+  - [x] no title, stay `/create` 
+  - [x] no description, stay `/create` 
+  - [x] no body, stay `/create`
+  - [x] no image, stay `/create`
   - [x] create valid project 
     - [x] exists in database 
     - [x] redirected to page `/project/{title}`
     - [x] image uploaded and moved to correct path
 - [ ] Delete Project 
   - [ ] deleting non existant project
-  - [ ] deleting existing project
-    - [ ] removed from database
-    - [ ] project image deleted from path
-    - [ ] redirected to page `/projectfinder`
+  - [x] deleting existing project
+    - [x] removed from database
+    - [x] project image deleted from path
+    - [x] redirected to page `/projectfinder`
 - [ ] Project Comment
   - [ ] create comment
     - [ ] comment to short
