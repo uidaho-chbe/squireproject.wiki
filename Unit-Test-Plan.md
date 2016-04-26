@@ -43,7 +43,10 @@ Follows is a compilation of all unit tests, checked ones being complete. Feel fr
     - [x] valid comment
     - [ ] comment to short
     - [ ] comment doesn't contain a letter
-  - [x] edit a comment
+  - [ ] edit a comment
+    - [x] valid comment
+    - [ ] comment to short
+    - [ ] comment doesn't contain a letter
   - [x] delete comment
 - [x] Project Following
   - [x] authenticated users view
