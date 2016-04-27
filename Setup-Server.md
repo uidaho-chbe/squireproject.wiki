@@ -89,3 +89,9 @@ squire@www:~/public$ rm phpMyAdmin-4.6.0-all-languages.zip
 apt-get install curl php5-cli git
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 ```
+
+## Install Java
+```
+sudo apt-get install default-jre
+sudo apt-get install default-jdk
+```
